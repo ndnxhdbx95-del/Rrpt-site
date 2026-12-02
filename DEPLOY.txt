@@ -1,0 +1,17 @@
+Deploy to Vercel (free account is enough)
+
+Option A - drag and drop (no tools):
+  1. Unzip this folder.
+  2. Go to vercel.com/new  ->  sign in  ->  "Deploy" from a folder / use the Vercel CLI step below.
+
+Option B - Vercel CLI (recommended):
+  npm i -g vercel
+  cd vercel_site
+  vercel          (first time: log in, accept defaults, framework = Other)
+  vercel --prod   (publishes to https://<name>.vercel.app)
+
+Option C - GitHub: push this folder to a repo, then "Import Project" on vercel.com/new (framework = Other, no build command).
+
+The installer is served from /downloads/RRPT-Engine-0.6.0-x64.msi (19 MB, fine for Vercel static files).
+Its SHA-256 is already shown on the page: 9fa2b93a1e4b516d6c87697b252dc3f4e75b76b0bedccacb072c6fd7ce1e8b63
+To release a new version: replace the file in downloads/, update version, the file name and msiSha256 in the DOWNLOADS line at the top of the script in index.html, then run  vercel --prod  again.
